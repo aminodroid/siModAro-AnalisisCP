@@ -1,0 +1,26 @@
+{
+  "collections": {
+    "identitas": {
+      "schema": {
+        "guruId": "string",
+        "nama": "string",
+        "mapel": "string",
+        "fase": "string",
+        "kelas": "string",
+        "tahunAjaran": "string",
+        "nip": "string"
+      }
+    },
+    "analisis_cp": {
+      "schema": {
+        "guruId": "string",
+        "mapel": "string",
+        "fase": "string",
+        "kelas": "string",
+        "elemenList": "array",
+        "tpList": "array",
+        "lastModified": "string"
+      }
+    }
+  }
+}

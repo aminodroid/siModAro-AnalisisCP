@@ -1,0 +1,6 @@
+{
+  "name": "siModArO - Analisis CP & TP",
+  "description": "Sub-modul Analisis CP & Dekonstruksi TP Kurikulum Merdeka untuk SMAN 1 Amonggedo dengan integrasi Google Drive dan kognitif SOLO Taxonomy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
